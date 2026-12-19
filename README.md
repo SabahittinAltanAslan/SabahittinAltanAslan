@@ -9,7 +9,7 @@ frontend'de **React / Next.js** ile çalışıyorum.
 - 🏢 Şu an: **Iyaş A.Ş.**
 - 🎓 Isparta Uygulamalı Bilimler Üniversitesi — Bilgisayar Mühendisliği
 - 💼 Tam zamanlı pozisyonlara ve freelance projelere açığım
-- 📫 [iyaskurumsal.com](https://iyaskurumsal.com/)
+- 📫 [LinkedIn](https://www.linkedin.com/in/altan-aslan-73b434272/) · [iyaskurumsal.com](https://iyaskurumsal.com/)
 
 ---
 
@@ -38,6 +38,6 @@ frontend'de **React / Next.js** ile çalışıyorum.
 ### 🤝 Birlikte çalışalım
 
 İşletmeniz için özel bir panel, sipariş/stok sistemi ya da web uygulaması mı lazım?
-LinkedIn'den yazın, kısa bir görüşmeyle ihtiyacı netleştirelim.
+[LinkedIn](https://www.linkedin.com/in/altan-aslan-73b434272/)'den yazın, kısa bir görüşmeyle ihtiyacı netleştirelim.
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=SabahittinAltanAslan&show_icons=true&hide_border=true&count_private=true)
