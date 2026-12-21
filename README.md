@@ -1,10 +1,12 @@
 # Hi, I'm Altan 👋
 
-**Full-Stack Developer** · .NET & TypeScript · Isparta, Türkiye
+**Full-Stack Developer** · TypeScript · PostgreSQL · Docker · Isparta, Türkiye
 
 I build web applications that solve real business problems: order and inventory management,
-marketplaces, ERP modules, QR menus and real-time dashboards. I work with **ASP.NET Core** and **NestJS**
-on the backend and **React / Next.js** on the frontend.
+marketplaces, ERP modules, QR menus and real-time dashboards. My main stack today is **TypeScript** —
+**NestJS** and **Fastify** on the backend, **React / Next.js** on the frontend, **PostgreSQL** for data —
+and I also take care of deployment and servers with **Docker**, **Nginx** and CI pipelines.
+I come from a solid **.NET / ASP.NET Core** background.
 
 - 🏢 Currently: Software Engineer at **IYAŞ A.Ş.**
 - 🎓 Computer Engineering — Isparta University of Applied Sciences
@@ -15,14 +17,16 @@ on the backend and **React / Next.js** on the frontend.
 
 ### 🛠 Tech Stack
 
-**Backend:** C# · ASP.NET Core (MVC, Web API, Minimal API) · Entity Framework Core · NestJS · Fastify · Express
-**Frontend:** TypeScript · React · Next.js · Vite · Tailwind CSS · .NET MAUI
-**Data:** PostgreSQL · SQL Server · Stored Procedures · Prisma · TypeORM
-**Architecture:** Clean / Onion Architecture · Modular Monolith · CQRS · Microservices · JWT Auth · Socket.IO (real-time)
+**Backend:** TypeScript · NestJS · Fastify · Express · Prisma · TypeORM · Socket.IO · Redis
+**Frontend:** React · Next.js · Vite · Tailwind CSS
+**Database:** PostgreSQL · SQL Server
+**DevOps & Servers:** Docker · Docker Compose · Nginx · Caddy · TLS · GitHub Actions (CI) · Plesk
+**.NET background:** C# · ASP.NET Core (MVC, Web API, Minimal API) · Entity Framework Core · .NET MAUI
+**Architecture:** Clean / Onion Architecture · Modular Monolith · CQRS · Microservices · JWT Auth
 
 ---
 
-### 📌 Featured Projects
+### 📌 Public Projects (earlier .NET work)
 
 | Project | What it does | Stack |
 |---|---|---|
